@@ -1,0 +1,4 @@
+vllm==0.34.0
+numpy
+scipy
+matplotlib
