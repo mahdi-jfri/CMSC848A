@@ -81,6 +81,10 @@ Each shift moves the model's choices about ten times as much as the rerun does. 
 - **No author code.** Section 3.2 does not give the number of instances, the temperature, the history format, or the FTRL settings. We chose 20 instances, temperature 0, one line per past round (`Round 3: [5.53, 6.50]`), and FTRL with the entropy regularizer and the standard step size. The paper's math uses losses, but its prompt says "rewards", so we give rewards. The generators give the same distribution either way, except Sine-trend, which is close.
 - **Feedback.** We only tested the version where the agent sees both rewards. When it sees only its chosen action's reward, even standard algorithms change under a shift.
 
+## How we used AI tools
+
+We picked the paper and the twist. Claude Opus 5.5, used through Claude Code, then wrote and ran the code under our direction and made the plots. For the talk, we sketched what each slide should say, and Claude built the slides from that outline.
+
 ## How to run
 
 The script `check_invariance.py` checks the shift math numerically. The model runs use four GPUs (L40S).
